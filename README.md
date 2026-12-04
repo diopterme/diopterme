@@ -15,7 +15,7 @@
 
 <table>
   <tr>
-    <td width="90" valign="top"><img src="assets/apps/lapsewright-icon.png" width="64" height="64" alt="Lapsewright 아이콘"></td>
+    <td width="90" valign="top"><br><img src="assets/apps/lapsewright-icon.png" width="64" height="64" alt="Lapsewright 아이콘"></td>
     <td>
       <h3><a href="https://github.com/diopterme/lapsewright">Lapsewright</a></h3>
       연속으로 찍은 사진(시퀀스 이미지) 폴더를 고르면 타임랩스 영상으로 만들어 줍니다.
@@ -35,7 +35,7 @@
     </td>
   </tr>
   <tr>
-    <td width="90" valign="top"><img src="assets/apps/overpoke-icon.png" width="64" height="64" alt="초과콕 아이콘"></td>
+    <td width="90" valign="top"><br><img src="assets/apps/overpoke-icon.png" width="64" height="64" alt="초과콕 아이콘"></td>
     <td>
       <h3><a href="https://github.com/diopterme/overpoke">초과콕</a></h3>
       근무시간이 아닐 때 매시 정각에 알림을 띄워 초과근무 기록을 잊지 않게 합니다.<br>
