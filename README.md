@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="72" valign="top"><img src="assets/apps/lapsewright-icon.png" width="56" height="56" alt="Lapsewright 아이콘"></td>
-    <td width="100%">
+    <td>
       <b><a href="https://github.com/diopterme/lapsewright">Lapsewright</a></b><br>
       연속으로 찍은 사진(시퀀스 이미지) 폴더를 고르면 타임랩스 영상으로 만들어 줍니다.
       <ul>
@@ -30,13 +30,13 @@
       <br><br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/apps/lapsewright-dark.jpg">
-        <img src="assets/apps/lapsewright-light.jpg" width="480" alt="Lapsewright 화면: 왼쪽에 미리보기, 오른쪽에 영상 설정">
+        <img src="assets/apps/lapsewright-light.jpg" width="100%" alt="Lapsewright 화면: 왼쪽에 미리보기, 오른쪽에 영상 설정">
       </picture>
     </td>
   </tr>
   <tr>
     <td width="72" valign="top"><img src="assets/apps/overpoke-icon.png" width="56" height="56" alt="초과콕 아이콘"></td>
-    <td width="100%">
+    <td>
       <b><a href="https://github.com/diopterme/overpoke">초과콕</a></b><br>
       근무시간이 아닐 때 매시 정각에 알림을 띄워 초과근무 기록을 잊지 않게 합니다.<br>
       다운로드: <a href="https://github.com/diopterme/overpoke/releases/latest">Windows 10/11</a> · <a href="https://github.com/diopterme/overpoke/releases/latest">macOS (M1 이후)</a>
@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <td width="72" valign="top" align="center"><sub>현상 중</sub></td>
-    <td width="100%">
+    <td>
       <b>밤결</b> 밤하늘 영상과 타임랩스에서 노이즈와 깜빡임을 없앱니다.<br>
       <b>FarmeBlur</b> 영상에 잔상이 남는 모션블러 효과를 넣습니다.
     </td>
