@@ -1,0 +1,17 @@
+<svg viewBox="0 0 64 64" fill="#e6edf3" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="dio-b" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <path d="M12.8 8 L34.4 8 A24 24 0 0 1 34.4 56 L12.8 56 Z" fill="#fff"></path>
+      <g fill="#000" stroke="#000" stroke-width="2.4" stroke-linecap="round">
+        <polygon points="44.24,32 38.72,22.44 27.68,22.44 22.16,32 27.68,41.56 38.72,41.56"></polygon>
+        <line x1="44.24" y1="32" x2="9.92" y2="-27.44"></line>
+        <line x1="38.72" y1="22.44" x2="-29.92" y2="22.44"></line>
+        <line x1="27.68" y1="22.44" x2="-6.64" y2="81.88"></line>
+        <line x1="22.16" y1="32" x2="56.48" y2="91.44"></line>
+        <line x1="27.68" y1="41.56" x2="96.32" y2="41.56"></line>
+        <line x1="38.72" y1="41.56" x2="73.04" y2="-17.88"></line>
+      </g>
+    </mask>
+  </defs>
+  <path d="M12.8 8 L34.4 8 A24 24 0 0 1 34.4 56 L12.8 56 Z" fill="#e6edf3" mask="url(#dio-b)"></path>
+</svg>
